@@ -4,8 +4,8 @@ Anomaly Detection System for Smart Waste Bins
 Detects:
 1. Illegal dumping (sudden fill-level jumps)
 2. Sensor malfunction (erratic readings, impossible values)
-3. Abnormal waste patterns (audio-image classification mismatch)
-
+3. Audio-image classification mismatches
+4. Abnormal fill rates
 Uses confidence scores, statistical analysis, and rule-based detection.
 """
 

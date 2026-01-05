@@ -1,0 +1,28 @@
+{
+  "input_shape": [
+    128,
+    128,
+    1
+  ],
+  "classes": [
+    "GLASS",
+    "HDPE",
+    "METAL",
+    "PET"
+  ],
+  "num_classes": 4,
+  "batch_size": 32,
+  "epochs": 10,
+  "initial_learning_rate": 0.001,
+  "min_learning_rate": 1e-06,
+  "dropout_rate": 0.5,
+  "l2_reg": 0.001,
+  "use_augmentation": true,
+  "freq_mask_param": 15,
+  "time_mask_param": 20,
+  "num_freq_masks": 2,
+  "num_time_masks": 2,
+  "model_dir": "models/audio_classifier",
+  "log_dir": "logs/audio_classifier",
+  "data_dir": "Audio_data"
+}

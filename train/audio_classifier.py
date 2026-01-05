@@ -52,8 +52,8 @@ class AudioClassifierConfig:
         self.num_classes = len(self.classes)
         
         # Training parameters
-        self.batch_size = 16
-        self.epochs = 30
+        self.batch_size = 32
+        self.epochs = 10
         self.initial_learning_rate = 0.001
         self.min_learning_rate = 1e-6
         
@@ -71,7 +71,7 @@ class AudioClassifierConfig:
         # Paths
         self.model_dir = 'models/audio_classifier'
         self.log_dir = 'logs/audio_classifier'
-        self.data_dir = 'data2'  # Uses data2 dataset with GLASS, HDPE, METAL, PET folders
+        self.data_dir = 'Audio_data'  # Uses Audio_data dataset with GLASS, HDPE, METAL, PET folders
         
     def to_dict(self):
         return {k: v for k, v in self.__dict__.items() if not k.startswith('_')}
@@ -787,7 +787,7 @@ def main():
     
     # Initialize configuration
     config = AudioClassifierConfig()
-    config.epochs = 30  # Reduced for demo
+    config.epochs = 10  # Using fewer epochs for faster training
     
     print("\nConfiguration:")
     for key, value in config.to_dict().items():
