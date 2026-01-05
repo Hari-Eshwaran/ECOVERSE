@@ -1,0 +1,90 @@
+{
+  "test_loss": 2.821643829345703,
+  "test_accuracy": 0.125,
+  "test_precision": 0.0,
+  "test_recall": 0.0,
+  "test_auc": 0.46875,
+  "roc_auc_weighted": 0.25595238095238093,
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "classification_report": {
+    "plastic": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "metal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 1.0
+    },
+    "glass": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "wood": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 2.0
+    },
+    "organic": {
+      "precision": 0.125,
+      "recall": 1.0,
+      "f1-score": 0.2222222222222222,
+      "support": 1.0
+    },
+    "accuracy": 0.125,
+    "macro avg": {
+      "precision": 0.025,
+      "recall": 0.2,
+      "f1-score": 0.04444444444444444,
+      "support": 8.0
+    },
+    "weighted avg": {
+      "precision": 0.015625,
+      "recall": 0.125,
+      "f1-score": 0.027777777777777776,
+      "support": 8.0
+    }
+  }
+}

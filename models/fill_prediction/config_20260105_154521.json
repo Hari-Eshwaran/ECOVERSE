@@ -1,0 +1,26 @@
+{
+  "sequence_length": 24,
+  "prediction_horizon": 12,
+  "lstm_units": [
+    64,
+    32
+  ],
+  "dense_units": [
+    32,
+    16
+  ],
+  "dropout_rate": 0.2,
+  "batch_size": 32,
+  "epochs": 50,
+  "learning_rate": 0.001,
+  "fill_threshold": 80,
+  "waste_types": [
+    "plastic",
+    "metal",
+    "glass",
+    "wood",
+    "organic"
+  ],
+  "model_dir": "models/fill_prediction",
+  "data_path": "smart_bin_events.csv"
+}
